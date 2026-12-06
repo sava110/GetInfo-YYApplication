@@ -12,7 +12,7 @@
                 "changelogHash": "sha256:5c539a0c669404ca1970b7cac89c8710ef1a937dd0e8e8066164ad3e2c505f69",
                 "fetchedAt": "2026-11-19T22:36:45Z"
             },
-            "lastCheckedAt": "2026-12-05T22:12:36Z",
+            "lastCheckedAt": "2026-12-06T22:17:33Z",
             "lastError": null,
             "history": [
                 {
@@ -78,7 +78,7 @@
                 "changelogHash": "sha256:5c539a0c669404ca1970b7cac89c8710ef1a937dd0e8e8066164ad3e2c505f69",
                 "fetchedAt": "2026-12-02T12:58:41Z"
             },
-            "lastCheckedAt": "2026-12-05T22:12:37Z",
+            "lastCheckedAt": "2026-12-06T22:17:33Z",
             "lastError": null,
             "history": [
                 {
@@ -174,7 +174,7 @@
                 "changelogHash": "sha256:3cf927193dcb59ce366869e5ac398cfda1ad1c3e3eac2c46f2315b88103f1c61",
                 "fetchedAt": "2026-11-27T23:17:34Z"
             },
-            "lastCheckedAt": "2026-12-05T22:12:47Z",
+            "lastCheckedAt": "2026-12-06T22:17:44Z",
             "lastError": null,
             "history": [
                 {
@@ -240,7 +240,7 @@
                 "changelogHash": "sha256:77063f0003fe705b1e2035d3d73f3ff4f0804ff60aa2d57605ff0ddfdc223dee",
                 "fetchedAt": "2026-11-27T23:17:25Z"
             },
-            "lastCheckedAt": "2026-12-05T22:12:38Z",
+            "lastCheckedAt": "2026-12-06T22:17:34Z",
             "lastError": null,
             "history": [
                 {
@@ -430,13 +430,13 @@
             "url": "https://apps.apple.com/jp/app/yy%E6%96%87%E5%AD%97%E8%B5%B7%E3%81%93%E3%81%97-%E9%AB%98%E6%80%A7%E8%83%BD%E3%81%A7%E3%82%B7%E3%83%B3%E3%83%97%E3%83%AB%E3%81%AA%E6%96%87%E5%AD%97%E8%B5%B7%E3%81%93%E3%81%97%E3%82%A2%E3%83%97%E3%83%AA/id1570419146?uo=4",
             "developer": "EQUOS RESEARCH CO.,LTD.",
             "latest": {
-                "version": "18.24.10",
-                "updated": 1795904057,
-                "recentChanges": "本バージョンでは下記対応を行いました。\n・おとコンパス機能のエラー処理の改善",
-                "changelogHash": "sha256:70479ab7d9ad40044f597dc75962ed0974ffff687da5de83fddc2cf856f1a606",
-                "fetchedAt": "2026-11-29T22:03:58Z"
+                "version": "18.24.12",
+                "updated": 1796574165,
+                "recentChanges": "本バージョンでは下記対応を行いました。\n・履歴の再文字起こしに使用する音声認識エンジンを、LLM 2.5に更新しました。\n・内部的な品質を改善しました。",
+                "changelogHash": "sha256:953e890306f42fa90867158d9608a5302b44a21f37331d9747410fae171f419b",
+                "fetchedAt": "2026-12-06T22:17:35Z"
             },
-            "lastCheckedAt": "2026-12-05T22:12:39Z",
+            "lastCheckedAt": "2026-12-06T22:17:35Z",
             "lastError": null,
             "history": [
                 {
@@ -648,6 +648,16 @@
                     "fetchedAt": "2026-11-29T22:03:58Z",
                     "gapSuspected": false,
                     "versionCompare": "parsed"
+                },
+                {
+                    "version": "18.24.12",
+                    "previousVersion": "18.24.10",
+                    "updated": 1796574165,
+                    "recentChanges": "本バージョンでは下記対応を行いました。\n・履歴の再文字起こしに使用する音声認識エンジンを、LLM 2.5に更新しました。\n・内部的な品質を改善しました。",
+                    "changelogHash": "sha256:953e890306f42fa90867158d9608a5302b44a21f37331d9747410fae171f419b",
+                    "fetchedAt": "2026-12-06T22:17:35Z",
+                    "gapSuspected": true,
+                    "versionCompare": "parsed"
                 }
             ]
         },
@@ -662,7 +672,7 @@
                 "changelogHash": "sha256:5ca0e9e64e57f6d09f5baa12ca6f112a2a39f8fc3bbff45484d0619d18cec3b9",
                 "fetchedAt": "2026-12-04T22:23:19Z"
             },
-            "lastCheckedAt": "2026-12-05T22:12:40Z",
+            "lastCheckedAt": "2026-12-06T22:17:36Z",
             "lastError": null,
             "history": [
                 {
@@ -818,7 +828,7 @@
                 "changelogHash": "sha256:60b6a4efc6ade2ee4cbc03898222a8cafce6da4e3156f59e7f82e387c21f86c7",
                 "fetchedAt": "2026-11-27T23:17:29Z"
             },
-            "lastCheckedAt": "2026-12-05T22:12:41Z",
+            "lastCheckedAt": "2026-12-06T22:17:38Z",
             "lastError": null,
             "history": [
                 {
@@ -854,7 +864,7 @@
                 "changelogHash": "sha256:60b6a4efc6ade2ee4cbc03898222a8cafce6da4e3156f59e7f82e387c21f86c7",
                 "fetchedAt": "2026-11-26T23:34:14Z"
             },
-            "lastCheckedAt": "2026-12-05T22:12:42Z",
+            "lastCheckedAt": "2026-12-06T22:17:39Z",
             "lastError": null,
             "history": [
                 {
@@ -890,7 +900,7 @@
                 "changelogHash": "sha256:f4890d5bf1f13aa11b31dcd0d8739837c944344d7598be6720517a17d711ae22",
                 "fetchedAt": "2026-12-03T17:05:30Z"
             },
-            "lastCheckedAt": "2026-12-05T22:12:44Z",
+            "lastCheckedAt": "2026-12-06T22:17:41Z",
             "lastError": null,
             "history": [
                 {
@@ -936,7 +946,7 @@
                 "changelogHash": "sha256:60b6a4efc6ade2ee4cbc03898222a8cafce6da4e3156f59e7f82e387c21f86c7",
                 "fetchedAt": "2026-11-27T23:17:32Z"
             },
-            "lastCheckedAt": "2026-12-05T22:12:45Z",
+            "lastCheckedAt": "2026-12-06T22:17:42Z",
             "lastError": null,
             "history": [
                 {
