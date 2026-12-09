@@ -12,7 +12,7 @@
                 "changelogHash": "sha256:5c539a0c669404ca1970b7cac89c8710ef1a937dd0e8e8066164ad3e2c505f69",
                 "fetchedAt": "2026-11-19T22:36:45Z"
             },
-            "lastCheckedAt": "2026-12-08T04:05:41Z",
+            "lastCheckedAt": "2026-12-09T01:13:08Z",
             "lastError": null,
             "history": [
                 {
@@ -78,7 +78,7 @@
                 "changelogHash": "sha256:5c539a0c669404ca1970b7cac89c8710ef1a937dd0e8e8066164ad3e2c505f69",
                 "fetchedAt": "2026-12-02T12:58:41Z"
             },
-            "lastCheckedAt": "2026-12-08T04:05:41Z",
+            "lastCheckedAt": "2026-12-09T01:13:08Z",
             "lastError": null,
             "history": [
                 {
@@ -174,7 +174,7 @@
                 "changelogHash": "sha256:3cf927193dcb59ce366869e5ac398cfda1ad1c3e3eac2c46f2315b88103f1c61",
                 "fetchedAt": "2026-11-27T23:17:34Z"
             },
-            "lastCheckedAt": "2026-12-08T04:05:51Z",
+            "lastCheckedAt": "2026-12-09T01:13:19Z",
             "lastError": null,
             "history": [
                 {
@@ -240,7 +240,7 @@
                 "changelogHash": "sha256:df8b4a1fd63ec60a43208257a255cd8710af0f1e9a35de18f141385467c4530e",
                 "fetchedAt": "2026-12-08T04:05:42Z"
             },
-            "lastCheckedAt": "2026-12-08T04:05:42Z",
+            "lastCheckedAt": "2026-12-09T01:13:10Z",
             "lastError": null,
             "history": [
                 {
@@ -446,7 +446,7 @@
                 "changelogHash": "sha256:cb76f636b86181e19c6308de5314c799f9c26d7425ad639b86a7af02419c890e",
                 "fetchedAt": "2026-12-08T04:05:43Z"
             },
-            "lastCheckedAt": "2026-12-08T04:05:43Z",
+            "lastCheckedAt": "2026-12-09T01:13:11Z",
             "lastError": null,
             "history": [
                 {
@@ -692,7 +692,7 @@
                 "changelogHash": "sha256:5ca0e9e64e57f6d09f5baa12ca6f112a2a39f8fc3bbff45484d0619d18cec3b9",
                 "fetchedAt": "2026-12-04T22:23:19Z"
             },
-            "lastCheckedAt": "2026-12-08T04:05:44Z",
+            "lastCheckedAt": "2026-12-09T01:13:12Z",
             "lastError": null,
             "history": [
                 {
@@ -848,7 +848,7 @@
                 "changelogHash": "sha256:60b6a4efc6ade2ee4cbc03898222a8cafce6da4e3156f59e7f82e387c21f86c7",
                 "fetchedAt": "2026-11-27T23:17:29Z"
             },
-            "lastCheckedAt": "2026-12-08T04:05:46Z",
+            "lastCheckedAt": "2026-12-09T01:13:13Z",
             "lastError": null,
             "history": [
                 {
@@ -884,8 +884,11 @@
                 "changelogHash": "sha256:60b6a4efc6ade2ee4cbc03898222a8cafce6da4e3156f59e7f82e387c21f86c7",
                 "fetchedAt": "2026-11-26T23:34:14Z"
             },
-            "lastCheckedAt": "2026-12-08T04:05:47Z",
-            "lastError": null,
+            "lastCheckedAt": "2026-12-09T01:13:15Z",
+            "lastError": {
+                "at": "2026-12-09T01:13:15Z",
+                "message": "app store status 502"
+            },
             "history": [
                 {
                     "version": "4.2.3",
@@ -920,8 +923,11 @@
                 "changelogHash": "sha256:f4890d5bf1f13aa11b31dcd0d8739837c944344d7598be6720517a17d711ae22",
                 "fetchedAt": "2026-12-03T17:05:30Z"
             },
-            "lastCheckedAt": "2026-12-08T04:05:48Z",
-            "lastError": null,
+            "lastCheckedAt": "2026-12-09T01:13:16Z",
+            "lastError": {
+                "at": "2026-12-09T01:13:16Z",
+                "message": "app store status 502"
+            },
             "history": [
                 {
                     "version": "2.5.7",
@@ -966,7 +972,7 @@
                 "changelogHash": "sha256:60b6a4efc6ade2ee4cbc03898222a8cafce6da4e3156f59e7f82e387c21f86c7",
                 "fetchedAt": "2026-11-27T23:17:32Z"
             },
-            "lastCheckedAt": "2026-12-08T04:05:49Z",
+            "lastCheckedAt": "2026-12-09T01:13:17Z",
             "lastError": null,
             "history": [
                 {
