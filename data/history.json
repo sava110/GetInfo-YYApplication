@@ -7,12 +7,12 @@
             "developer": "YYSYSTEM",
             "latest": {
                 "version": "Varies with device",
-                "updated": 1795079400,
-                "recentChanges": "以下の内容に対応しています。\n・AiLENSのシアターモード対応\n※最新版のAiLENSのFWが必要です",
-                "changelogHash": "sha256:5c539a0c669404ca1970b7cac89c8710ef1a937dd0e8e8066164ad3e2c505f69",
-                "fetchedAt": "2026-11-19T22:36:45Z"
+                "updated": 1795690235,
+                "recentChanges": "以下の内容に対応しています。\n・YYProbe個人版（Lite版）の利用規約を更新しました。改訂後の規約は2026年11月30日から適用されます。\n※旧規約に同意済みの方も、アップデート後、初めて個人版を利用する際に、改訂後の規約をご確認のうえ、再度ご同意ください。",
+                "changelogHash": "sha256:b5964443eaa4f3994025014bcbd4eb6494e38802a16d64654901b4f8a22c168a",
+                "fetchedAt": "2026-12-14T05:29:41Z"
             },
-            "lastCheckedAt": "2026-12-13T05:51:55Z",
+            "lastCheckedAt": "2026-12-14T05:29:41Z",
             "lastError": null,
             "history": [
                 {
@@ -64,6 +64,16 @@
                     "fetchedAt": "2026-11-19T22:36:45Z",
                     "gapSuspected": false,
                     "versionCompare": "unparsed"
+                },
+                {
+                    "version": "Varies with device",
+                    "previousVersion": "Varies with device",
+                    "updated": 1795690235,
+                    "recentChanges": "以下の内容に対応しています。\n・YYProbe個人版（Lite版）の利用規約を更新しました。改訂後の規約は2026年11月30日から適用されます。\n※旧規約に同意済みの方も、アップデート後、初めて個人版を利用する際に、改訂後の規約をご確認のうえ、再度ご同意ください。",
+                    "changelogHash": "sha256:b5964443eaa4f3994025014bcbd4eb6494e38802a16d64654901b4f8a22c168a",
+                    "fetchedAt": "2026-12-14T05:29:41Z",
+                    "gapSuspected": false,
+                    "versionCompare": "unparsed"
                 }
             ]
         },
@@ -78,7 +88,7 @@
                 "changelogHash": "sha256:5c539a0c669404ca1970b7cac89c8710ef1a937dd0e8e8066164ad3e2c505f69",
                 "fetchedAt": "2026-12-02T12:58:41Z"
             },
-            "lastCheckedAt": "2026-12-13T05:51:56Z",
+            "lastCheckedAt": "2026-12-14T05:29:42Z",
             "lastError": null,
             "history": [
                 {
@@ -174,7 +184,7 @@
                 "changelogHash": "sha256:3cf927193dcb59ce366869e5ac398cfda1ad1c3e3eac2c46f2315b88103f1c61",
                 "fetchedAt": "2026-11-27T23:17:34Z"
             },
-            "lastCheckedAt": "2026-12-13T05:52:06Z",
+            "lastCheckedAt": "2026-12-14T05:29:53Z",
             "lastError": null,
             "history": [
                 {
@@ -240,7 +250,7 @@
                 "changelogHash": "sha256:be8cb4016588e42d487586bed25546dc5ea7d6ae1927e5a13ccb7be5fa589a4e",
                 "fetchedAt": "2026-12-13T05:51:57Z"
             },
-            "lastCheckedAt": "2026-12-13T05:51:57Z",
+            "lastCheckedAt": "2026-12-14T05:29:43Z",
             "lastError": null,
             "history": [
                 {
@@ -456,7 +466,7 @@
                 "changelogHash": "sha256:f5c58f5cbb283af450da737aaf3f015d131c192008fb5590575307b7d71c00f9",
                 "fetchedAt": "2026-12-13T05:51:58Z"
             },
-            "lastCheckedAt": "2026-12-13T05:51:58Z",
+            "lastCheckedAt": "2026-12-14T05:29:44Z",
             "lastError": null,
             "history": [
                 {
@@ -712,7 +722,7 @@
                 "changelogHash": "sha256:5ca0e9e64e57f6d09f5baa12ca6f112a2a39f8fc3bbff45484d0619d18cec3b9",
                 "fetchedAt": "2026-12-04T22:23:19Z"
             },
-            "lastCheckedAt": "2026-12-13T05:51:59Z",
+            "lastCheckedAt": "2026-12-14T05:29:45Z",
             "lastError": null,
             "history": [
                 {
@@ -868,7 +878,7 @@
                 "changelogHash": "sha256:60b6a4efc6ade2ee4cbc03898222a8cafce6da4e3156f59e7f82e387c21f86c7",
                 "fetchedAt": "2026-11-27T23:17:29Z"
             },
-            "lastCheckedAt": "2026-12-13T05:52:00Z",
+            "lastCheckedAt": "2026-12-14T05:29:47Z",
             "lastError": null,
             "history": [
                 {
@@ -904,7 +914,7 @@
                 "changelogHash": "sha256:60b6a4efc6ade2ee4cbc03898222a8cafce6da4e3156f59e7f82e387c21f86c7",
                 "fetchedAt": "2026-11-26T23:34:14Z"
             },
-            "lastCheckedAt": "2026-12-13T05:52:01Z",
+            "lastCheckedAt": "2026-12-14T05:29:48Z",
             "lastError": null,
             "history": [
                 {
@@ -940,7 +950,7 @@
                 "changelogHash": "sha256:f4890d5bf1f13aa11b31dcd0d8739837c944344d7598be6720517a17d711ae22",
                 "fetchedAt": "2026-12-03T17:05:30Z"
             },
-            "lastCheckedAt": "2026-12-13T05:52:03Z",
+            "lastCheckedAt": "2026-12-14T05:29:49Z",
             "lastError": null,
             "history": [
                 {
@@ -986,7 +996,7 @@
                 "changelogHash": "sha256:60b6a4efc6ade2ee4cbc03898222a8cafce6da4e3156f59e7f82e387c21f86c7",
                 "fetchedAt": "2026-11-27T23:17:32Z"
             },
-            "lastCheckedAt": "2026-12-13T05:52:04Z",
+            "lastCheckedAt": "2026-12-14T05:29:50Z",
             "lastError": null,
             "history": [
                 {
