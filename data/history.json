@@ -12,7 +12,7 @@
                 "changelogHash": "sha256:b5964443eaa4f3994025014bcbd4eb6494e38802a16d64654901b4f8a22c168a",
                 "fetchedAt": "2026-12-14T05:29:41Z"
             },
-            "lastCheckedAt": "2026-12-18T19:34:48Z",
+            "lastCheckedAt": "2026-12-19T19:01:34Z",
             "lastError": null,
             "history": [
                 {
@@ -88,7 +88,7 @@
                 "changelogHash": "sha256:33cdfcf46daba3e7ecf68b4c94d8f859703446f82e868965a2dbb21ebe128718",
                 "fetchedAt": "2026-12-15T11:53:35Z"
             },
-            "lastCheckedAt": "2026-12-18T19:34:49Z",
+            "lastCheckedAt": "2026-12-19T19:01:34Z",
             "lastError": null,
             "history": [
                 {
@@ -194,7 +194,7 @@
                 "changelogHash": "sha256:3cf927193dcb59ce366869e5ac398cfda1ad1c3e3eac2c46f2315b88103f1c61",
                 "fetchedAt": "2026-12-18T19:35:00Z"
             },
-            "lastCheckedAt": "2026-12-18T19:35:00Z",
+            "lastCheckedAt": "2026-12-19T19:01:46Z",
             "lastError": null,
             "history": [
                 {
@@ -270,7 +270,7 @@
                 "changelogHash": "sha256:8156cade764de86fbd0f388993fad016cd73d23a6a246745eb8b4c6fbfd7e61e",
                 "fetchedAt": "2026-12-16T22:31:17Z"
             },
-            "lastCheckedAt": "2026-12-18T19:34:50Z",
+            "lastCheckedAt": "2026-12-19T19:01:35Z",
             "lastError": null,
             "history": [
                 {
@@ -506,7 +506,7 @@
                 "changelogHash": "sha256:0d8421b58715492a647282dfb8a0e7bb52e26dae661792d738ae2154eb43efb0",
                 "fetchedAt": "2026-12-18T19:34:51Z"
             },
-            "lastCheckedAt": "2026-12-18T19:34:51Z",
+            "lastCheckedAt": "2026-12-19T19:01:37Z",
             "lastError": null,
             "history": [
                 {
@@ -776,13 +776,13 @@
             "url": "https://apps.apple.com/jp/app/yy%E3%83%AC%E3%82%BB%E3%83%97%E3%82%B7%E3%83%A7%E3%83%B3-%E7%B0%A1%E5%8D%98%E3%81%A7%E6%89%8B%E8%BB%BD%E3%81%AB%E4%BD%BF%E3%81%88%E3%82%8B%E9%9F%B3%E5%A3%B0%E8%AA%8D%E8%AD%98%E3%82%A2%E3%83%97%E3%83%AA/id6443889584?uo=4",
             "developer": "EQUOS RESEARCH CO.,LTD.",
             "latest": {
-                "version": "6.4.4",
-                "updated": 1797448339,
-                "recentChanges": "本バージョンでは下記対応を行いました。\n\n・日本語字幕の行頭に句読点が残ることがある不具合を修正しました。\n・読みが長いルビの表示や、文字サイズを大きくしたときの折り返しを改善しました。\n・音声認識を切り替えたときの字幕の重複を防ぎ、発言の訂正・削除の動作を改善しました。\n・音声認識と録音の安定性を向上しました。\n・内部的な品質を改善しました。",
-                "changelogHash": "sha256:7301647d1eae5736ba254345bb3c0ccc2ec9795a9f1998f4fc8b35bc9e0e5a18",
-                "fetchedAt": "2026-12-16T22:31:20Z"
+                "version": "6.4.6",
+                "updated": 1797639049,
+                "recentChanges": "本バージョンでは下記対応を行いました。\n\n・発言を編集する際の翻訳処理を改善しました。\n・内部的な品質を改善しました。",
+                "changelogHash": "sha256:4dd3400c7b7e0db16ee7af8b4ce0441c58d4e92bad0ab51b693a8687a26edf76",
+                "fetchedAt": "2026-12-19T19:01:38Z"
             },
-            "lastCheckedAt": "2026-12-18T19:34:53Z",
+            "lastCheckedAt": "2026-12-19T19:01:38Z",
             "lastError": null,
             "history": [
                 {
@@ -934,6 +934,16 @@
                     "fetchedAt": "2026-12-16T22:31:20Z",
                     "gapSuspected": false,
                     "versionCompare": "parsed"
+                },
+                {
+                    "version": "6.4.6",
+                    "previousVersion": "6.4.4",
+                    "updated": 1797639049,
+                    "recentChanges": "本バージョンでは下記対応を行いました。\n\n・発言を編集する際の翻訳処理を改善しました。\n・内部的な品質を改善しました。",
+                    "changelogHash": "sha256:4dd3400c7b7e0db16ee7af8b4ce0441c58d4e92bad0ab51b693a8687a26edf76",
+                    "fetchedAt": "2026-12-19T19:01:38Z",
+                    "gapSuspected": true,
+                    "versionCompare": "parsed"
                 }
             ]
         },
@@ -948,7 +958,7 @@
                 "changelogHash": "sha256:60b6a4efc6ade2ee4cbc03898222a8cafce6da4e3156f59e7f82e387c21f86c7",
                 "fetchedAt": "2026-11-27T23:17:29Z"
             },
-            "lastCheckedAt": "2026-12-18T19:34:54Z",
+            "lastCheckedAt": "2026-12-19T19:01:39Z",
             "lastError": null,
             "history": [
                 {
@@ -984,7 +994,7 @@
                 "changelogHash": "sha256:60b6a4efc6ade2ee4cbc03898222a8cafce6da4e3156f59e7f82e387c21f86c7",
                 "fetchedAt": "2026-11-26T23:34:14Z"
             },
-            "lastCheckedAt": "2026-12-18T19:34:55Z",
+            "lastCheckedAt": "2026-12-19T19:01:41Z",
             "lastError": null,
             "history": [
                 {
@@ -1020,7 +1030,7 @@
                 "changelogHash": "sha256:f4890d5bf1f13aa11b31dcd0d8739837c944344d7598be6720517a17d711ae22",
                 "fetchedAt": "2026-12-03T17:05:30Z"
             },
-            "lastCheckedAt": "2026-12-18T19:34:56Z",
+            "lastCheckedAt": "2026-12-19T19:01:42Z",
             "lastError": null,
             "history": [
                 {
@@ -1066,7 +1076,7 @@
                 "changelogHash": "sha256:60b6a4efc6ade2ee4cbc03898222a8cafce6da4e3156f59e7f82e387c21f86c7",
                 "fetchedAt": "2026-11-27T23:17:32Z"
             },
-            "lastCheckedAt": "2026-12-18T19:34:57Z",
+            "lastCheckedAt": "2026-12-19T19:01:43Z",
             "lastError": null,
             "history": [
                 {
