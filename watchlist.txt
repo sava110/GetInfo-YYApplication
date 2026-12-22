@@ -1,4 +1,4 @@
-# Play のパッケージ名、または App Store は「ios バンドルID」
+# Google Play はパッケージ名、App Store は「ios/mac バンドルID」、YouTube は「youtube チャンネルID」
 yyprobe.yysystem.android
 yytranscript.yysystem.android
 ios com.yysystem.YYProbe-Lite
@@ -8,3 +8,5 @@ ios YYSystem.YYEmergencySound
 ios YYSystem.YYAtmosphereCamera
 ios com.yysystem.YYSpeechAssessment
 ios com.yysystem.YYCommCards
+mac YYSystem.YYFaceTalk
+youtube UCUO0QNAilxu52Csw2Bl_EYg

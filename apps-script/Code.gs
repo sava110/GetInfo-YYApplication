@@ -11,8 +11,9 @@
  *   GitHub Actions が 00:00 JST 前後に history.json を更新し、このスクリプトは 06:00 JST 前後にそれを読む。
  *   アプリごとに既存データの空行を詰め、最終行のすぐ下に新しい履歴を古い順に足す。
  *   データが空のアプリは、GitHub に保存されている最初の履歴から取り込む。
- *   iOS / デスクトップは Ver の変化だけで記入。Android は Ver またはアプデ文面の変化で記入。
- *   既存データを詰めるときは反映済み・記事URLも一緒に移動する。新規行の入力は人が行う。
+ *   iOS / Mac / デスクトップは Ver の変化、Android は Ver またはアプデ文面の変化で記入。
+ *   YouTube は動画IDの変化で記入し、公開日時・タイトル・動画URLを表示する。
+ *   既存データを詰めるときは反映済み・記事URLも一緒に移動する。これらの項目は手入力する。
  *
  * 既存の週次表（シート1 など）は触らない。無いときは「自動取得」シートを作る。
  */
@@ -38,6 +39,8 @@ var APPS = [
   { label: "YY雰囲気カメラ", id: "YYSystem.YYAtmosphereCamera" },
   { label: "YY発音分析", id: "com.yysystem.YYSpeechAssessment" },
   { label: "YYCommCards", id: "com.yysystem.YYCommCards" },
+  { label: "YYFaceTalk (Mac)", id: "YYSystem.YYFaceTalk" },
+  { label: "YYSystem YouTube", id: "UCUO0QNAilxu52Csw2Bl_EYg", youtube: true },
 ];
 
 function onOpen() {
@@ -123,7 +126,11 @@ function ensureHeaders_(sheet) {
   var fields = [];
   APPS.forEach(function (app) {
     names.push(app.label, "", "", "", "");
-    fields.push("情報取得日時", "アプリVer", "アプデ内容", "反映済み", "記事URL");
+    if (app.youtube) {
+      fields.push("公開日時", "動画ID", "動画タイトル", "反映済み", "動画URL");
+    } else {
+      fields.push("情報取得日時", "アプリVer", "アプデ内容", "反映済み", "記事URL");
+    }
   });
   sheet.getRange(1, 1, 1, width).breakApart();
   sheet.getRange(1, 1, 1, width).setValues([names]);
@@ -186,7 +193,18 @@ function syncAppHistories_(sheet, document) {
     }
     sheet.getRange(nextRow, column + 1, pending.length, 1).setNumberFormat("@");
     sheet.getRange(nextRow, column + 2, pending.length, 1).setWrap(true);
-    sheet.getRange(nextRow, column, pending.length, 3).setValues(pending);
+    if (app.youtube) {
+      var videos = pending.map(function (entry) {
+        var title = entry[2].startsWith("=") ? "'" + entry[2] : entry[2];
+        var url = /^[A-Za-z0-9_-]{11}$/.test(entry[1])
+          ? "https://www.youtube.com/watch?v=" + entry[1]
+          : "";
+        return [entry[0], entry[1], title, "", url];
+      });
+      sheet.getRange(nextRow, column, videos.length, COLS_PER_APP).setValues(videos);
+    } else {
+      sheet.getRange(nextRow, column, pending.length, 3).setValues(pending);
+    }
   });
 }
 
@@ -195,8 +213,11 @@ function pendingHistory_(app, record, lastEntry) {
     ? record.history
     : record.latest ? [record.latest] : [];
   var entries = history.map(function (entry) {
+    var stamp = app.youtube && typeof entry.updated === "number"
+      ? sheetTimestamp_(new Date(entry.updated * 1000))
+      : formatFetchedAt_(entry.fetchedAt);
     return [
-      formatFetchedAt_(entry.fetchedAt),
+      stamp,
       entry.version == null ? "" : String(entry.version),
       entry.recentChanges == null ? "" : String(entry.recentChanges),
     ];

@@ -7,6 +7,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 from playarchive.config import Config
+from playarchive.youtube import CHANNEL_ID, video_url
 
 TOKYO = ZoneInfo("Asia/Tokyo")
 
@@ -22,10 +23,20 @@ COLUMNS: tuple[tuple[str, str], ...] = (
     ("YY雰囲気カメラ", "YYSystem.YYAtmosphereCamera"),
     ("YY発音分析", "com.yysystem.YYSpeechAssessment"),
     ("YYCommCards", "com.yysystem.YYCommCards"),
+    ("YYFaceTalk (Mac)", "YYSystem.YYFaceTalk"),
+    ("YYSystem YouTube", CHANNEL_ID),
 )
 
 HEADER_APPS = tuple(label for group in COLUMNS for label in (group[0], "", ""))
-HEADER_FIELDS = tuple(field for _ in COLUMNS for field in ("アプデ日", "Ver.", "内容"))
+HEADER_FIELDS = tuple(
+    field
+    for _, app_id in COLUMNS
+    for field in (
+        ("公開日", "動画タイトル", "動画URL")
+        if app_id == CHANNEL_ID
+        else ("アプデ日", "Ver.", "内容")
+    )
+)
 
 
 class SheetsError(Exception):
@@ -56,7 +67,11 @@ def build_values_row(document: dict) -> list[str]:
         apps = {}
     row: list[str] = []
     for _label, app_id in COLUMNS:
-        row.extend(cells_for_app(apps.get(app_id)))
+        date, version, changes = cells_for_app(apps.get(app_id))
+        if app_id == CHANNEL_ID:
+            row.extend([date, changes, video_url(version)])
+        else:
+            row.extend([date, version, changes])
     return row
 
 

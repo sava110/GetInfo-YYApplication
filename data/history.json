@@ -1110,6 +1110,58 @@
                     "versionCompare": "parsed"
                 }
             ]
+        },
+        "YYSystem.YYFaceTalk": {
+            "title": "YYFaceTalk",
+            "url": "https://apps.apple.com/jp/app/yyfacetalk/id6768201468?mt=12&uo=4",
+            "developer": "EQUOS RESEARCH CO.,LTD.",
+            "latest": {
+                "version": "1.2.28",
+                "updated": 1796835207,
+                "recentChanges": "読み上げコントローラーで、話者ごとにセリフを表示するサブアバターを選べるようになりました。\nサブアバターごとにキャラの大きさや、吹き出しの文字・色・表示時間を設定できます。\n別の話者が話し始めても、先の吹き出しは設定した時間まで表示されます。メインアバターの音声認識による吹き出しも同時に表示できます。",
+                "changelogHash": "sha256:a868f25453378bec664a8d2d3e51b412e11edde07bf88b645bdb0ae32a456a38",
+                "fetchedAt": "2026-12-22T01:34:07Z"
+            },
+            "lastCheckedAt": "2026-12-22T01:34:07Z",
+            "lastError": null,
+            "history": [
+                {
+                    "version": "1.2.28",
+                    "previousVersion": null,
+                    "updated": 1796835207,
+                    "recentChanges": "読み上げコントローラーで、話者ごとにセリフを表示するサブアバターを選べるようになりました。\nサブアバターごとにキャラの大きさや、吹き出しの文字・色・表示時間を設定できます。\n別の話者が話し始めても、先の吹き出しは設定した時間まで表示されます。メインアバターの音声認識による吹き出しも同時に表示できます。",
+                    "changelogHash": "sha256:a868f25453378bec664a8d2d3e51b412e11edde07bf88b645bdb0ae32a456a38",
+                    "fetchedAt": "2026-12-22T01:34:07Z",
+                    "gapSuspected": false,
+                    "versionCompare": "parsed"
+                }
+            ]
+        },
+        "UCUO0QNAilxu52Csw2Bl_EYg": {
+            "title": "YYSystem Official",
+            "url": "https://www.youtube.com/watch?v=fwaT_XtFZQE",
+            "developer": "YYSystem Official",
+            "latest": {
+                "version": "fwaT_XtFZQE",
+                "updated": 1797594175,
+                "recentChanges": "【配信アーカイブ】もっと使いこなそう！YYSystem活用ウェビナー Vol.1",
+                "changelogHash": "sha256:52d05c1becb6043d5ba6b288d7b31e2912e22cd88a7e0d13e30d8e7a3f012c67",
+                "fetchedAt": "2026-12-22T01:34:07Z"
+            },
+            "lastCheckedAt": "2026-12-22T01:34:07Z",
+            "lastError": null,
+            "history": [
+                {
+                    "version": "fwaT_XtFZQE",
+                    "previousVersion": null,
+                    "updated": 1797594175,
+                    "recentChanges": "【配信アーカイブ】もっと使いこなそう！YYSystem活用ウェビナー Vol.1",
+                    "changelogHash": "sha256:52d05c1becb6043d5ba6b288d7b31e2912e22cd88a7e0d13e30d8e7a3f012c67",
+                    "fetchedAt": "2026-12-22T01:34:07Z",
+                    "gapSuspected": false,
+                    "versionCompare": "unparsed"
+                }
+            ]
         }
     }
 }

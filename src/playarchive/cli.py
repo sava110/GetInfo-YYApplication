@@ -13,6 +13,7 @@ from playarchive.releasenotes import fetch_latest_release
 from playarchive.sheets import SheetsError, build_table, write_table
 from playarchive.store import HistoryError, load_history, save_history
 from playarchive.table import write_markdown
+from playarchive.youtube import fetch_latest_video, video_url
 
 _GAP_NOTE = (
     "番号が飛んで見えます。飛んだあいだの文面はこの取得では入手していません。"
@@ -29,7 +30,7 @@ def main(argv: list[str] | None = None) -> int:
     sub.add_parser("list", help="監視中アプリの概要を表示する")
     show = sub.add_parser("show", help="保存済みの履歴を表示する")
     show.add_argument("package")
-    peek = sub.add_parser("peek", help="ストアの現在値を表示する")
+    peek = sub.add_parser("peek", help="取得元の現在値を表示する")
     peek.add_argument("package")
     sub.add_parser("sheets", help="history.json の最新値をスプレッドシートへ書く")
     sub.add_parser("table", help="history.json から README.md の表を作る")
@@ -62,6 +63,7 @@ def run_check(
     now: str | None = None,
     sleep=time.sleep,
     release_fetcher=fetch_latest_release,
+    youtube_fetcher=fetch_latest_video,
 ) -> int:
     try:
         entries = load_watchlist(config.watchlist_path)
@@ -84,8 +86,10 @@ def run_check(
         if fetched and config.request_interval_seconds:
             sleep(config.request_interval_seconds)
         fetched = True
-        if source == "ios":
+        if source in {"ios", "mac"}:
             fetch_fn = lambda ident=identifier: store.fetch(ident, config.country)
+        elif source == "youtube":
+            fetch_fn = lambda ident=identifier: youtube_fetcher(ident)
         else:
             fetch_fn = lambda ident=identifier: fetcher.fetch(
                 ident, config.lang, config.country
@@ -166,8 +170,19 @@ def run_peek_any(config: Config, package_id: str) -> int:
     source = _peek_source(config, package_id)
     if source == "notes":
         return run_peek_release()
-    if source == "ios":
+    if source in {"ios", "mac"}:
         return run_peek_appstore(config, AppStoreFetcher(), package_id)
+    if source == "youtube":
+        try:
+            video = fetch_latest_video(package_id)
+        except FetchError as exc:
+            print(_one_line(str(exc) or "fetch failed"), file=sys.stderr)
+            return 1
+        print(video.title)
+        print(f"公開日時: {_format_updated(video.updated)}")
+        print(video.recent_changes)
+        print(video.url)
+        return 0
     return run_peek(config, PlayFetcher(), package_id)
 
 
@@ -247,6 +262,8 @@ def _peek_source(config: Config, package_id: str) -> str:
     url = (document.get("apps") or {}).get(package_id, {}).get("url") or ""
     if "apps.apple.com" in url or "itunes.apple.com" in url:
         return "ios"
+    if url.startswith("https://www.youtube.com/watch?v="):
+        return "youtube"
     return "play"
 
 
@@ -319,6 +336,11 @@ def _list_line(package_id: str, app: dict | None) -> str:
     latest = app["latest"]
     count = len(app.get("history") or [])
     checked = app.get("lastCheckedAt") or "-"
+    if (app.get("url") or "").startswith("https://www.youtube.com/watch?v="):
+        return (
+            f"{title}  {package_id}  最新動画 {latest.get('recentChanges') or '-'}  "
+            f"最終確認 {checked}  履歴 {count}"
+        )
     return (
         f"{title}  {package_id}  版 {latest.get('version') or '-'}  "
         f"最終確認 {checked}  履歴 {count}"
@@ -331,6 +353,14 @@ def _render_show(package_id: str, app: dict) -> str:
     lines = [f"{title} ({package_id})", f"履歴 {len(history)} 件", ""]
     for entry in reversed(history):
         version = entry.get("version") or "-"
+        if (app.get("url") or "").startswith("https://www.youtube.com/watch?v="):
+            lines.extend([
+                f"公開日時 {_format_updated(entry.get('updated'))}",
+                entry.get("recentChanges") or "",
+                video_url(version),
+                "",
+            ])
+            continue
         when_label = "リリース日" if _is_release_note(app) else "ストア更新"
         lines.append(
             f"{entry.get('fetchedAt') or '-'}  版 {version}  "

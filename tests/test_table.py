@@ -42,7 +42,7 @@ class TableRenderTest(unittest.TestCase):
         text = render_markdown(document, generated_at="2026-09-28T00:00:00Z")
         self.assertIn("生成: 2026-09-28 09:00 JST", text)
         self.assertIn("GitHub のリポジトリ画面でこの README を開くと表として表示されます。", text)
-        self.assertIn("| アプリ | アプデ日 | Ver. | 内容 |", text)
+        self.assertIn("| 対象 | 更新日 / 公開日 | Ver. / 動画 | 内容 |", text)
         self.assertIn("| YY文字起こし iOS | 26/09/28 | 18.20.16 | 一行目<br>二行目 |", text)
         self.assertIn("## YY文字起こし iOS", text)
         self.assertIn("| 記録した日時 | アプデ日 | Ver. | 欠番 | 内容 |", text)

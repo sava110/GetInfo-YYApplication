@@ -146,6 +146,8 @@ class SheetsLayoutTest(unittest.TestCase):
                 "YY雰囲気カメラ",
                 "YY発音分析",
                 "YYCommCards",
+                "YYFaceTalk (Mac)",
+                "YYSystem YouTube",
             ],
         )
         table = build_table(sample_document())
@@ -157,14 +159,15 @@ class SheetsLayoutTest(unittest.TestCase):
         self.assertEqual(table[2][10], "Varies with device")
         self.assertEqual(table[2][15:18], ["26/08/06", "4.0.7", "画面表示の不具合を修正"])
         self.assertEqual(table[2][27:30], ["26/08/08", "1.2.6", "表示を改善しました"])
-        self.assertEqual(len(table[2]), 30)
-        self.assertEqual(len(HEADER_APPS), 30)
-        self.assertEqual(len(HEADER_FIELDS), 30)
+        self.assertEqual(table[1][-3:], ["公開日", "動画タイトル", "動画URL"])
+        self.assertEqual(len(table[2]), 36)
+        self.assertEqual(len(HEADER_APPS), 36)
+        self.assertEqual(len(HEADER_FIELDS), 36)
 
     def test_missing_app_leaves_three_empty_cells(self):
         self.assertEqual(cells_for_app(None), ["", "", ""])
         table = build_table({"schemaVersion": 1, "apps": {}})
-        self.assertEqual(table[2], [""] * 30)
+        self.assertEqual(table[2], [""] * 36)
 
     def test_tokyo_date_from_utc_timestamp(self):
         stamp = int(datetime(2026, 9, 27, 22, 38, 45, tzinfo=timezone.utc).timestamp())
@@ -187,9 +190,9 @@ class SheetsLayoutTest(unittest.TestCase):
         name = write_table(build_table(sample_document()), config, client=client)
         self.assertEqual(name, "自動取得")
         self.assertEqual(client.opened, "sheet-id")
-        self.assertEqual(spreadsheet.added, ("自動取得", 10, 30))
+        self.assertEqual(spreadsheet.added, ("自動取得", 10, 36))
         written = spreadsheet.worksheets["自動取得"].updated
-        self.assertEqual(written[0], "A1:AD3")
+        self.assertEqual(written[0], "A1:AJ3")
         self.assertEqual(written[1][0][0], "YY文字起こし iOS")
         self.assertNotIn("シート1", spreadsheet.added)
 
@@ -214,7 +217,7 @@ class SheetsLayoutTest(unittest.TestCase):
             code = run_sheets(config, client=FakeClient(spreadsheet))
             self.assertEqual(code, 0)
             sheet = spreadsheet.worksheets["自動取得"]
-            self.assertEqual(sheet.col_count, 30)
+            self.assertEqual(sheet.col_count, 36)
             values = sheet.updated[1]
             self.assertEqual(values[2][1], "18.20.16")
 

@@ -5,8 +5,10 @@ import tomllib
 from dataclasses import dataclass
 from pathlib import Path
 
+from playarchive.youtube import CHANNEL_ID_PATTERN
+
 PACKAGE_PATTERN = re.compile(r"^[a-zA-Z][a-zA-Z0-9_-]*(\.[a-zA-Z][a-zA-Z0-9_-]*)+$")
-IOS_LINE = re.compile(r"^ios\s+(\S+)$", re.IGNORECASE)
+SOURCE_LINE = re.compile(r"^(ios|mac|youtube)\s+(\S+)$", re.IGNORECASE)
 
 
 class ConfigError(Exception):
@@ -66,7 +68,7 @@ def load_config(path: Path | None = None) -> Config:
 
 
 def load_watchlist(path: Path) -> list[tuple[str, str]]:
-    """Return (source, identifier) in file order. source is play, ios, or invalid."""
+    """Return (source, identifier) in file order."""
     if not path.exists():
         raise ConfigError(f"監視リストがありません: {path}")
     try:
@@ -90,11 +92,16 @@ def load_watchlist(path: Path) -> list[tuple[str, str]]:
 
 
 def _parse_watch_line(line: str) -> tuple[str, str]:
-    ios = IOS_LINE.fullmatch(line)
-    if ios:
-        identifier = ios.group(1)
+    match = SOURCE_LINE.fullmatch(line)
+    if match:
+        source, identifier = match.groups()
+        source = source.lower()
+        if source == "youtube":
+            if CHANNEL_ID_PATTERN.fullmatch(identifier):
+                return source, identifier
+            return "invalid", line
         if identifier.isdigit() or PACKAGE_PATTERN.fullmatch(identifier):
-            return "ios", identifier
+            return source, identifier
         return "invalid", line
     if PACKAGE_PATTERN.fullmatch(line):
         return "play", line
