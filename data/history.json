@@ -12,7 +12,7 @@
                 "changelogHash": "sha256:b5964443eaa4f3994025014bcbd4eb6494e38802a16d64654901b4f8a22c168a",
                 "fetchedAt": "2026-12-14T05:29:41Z"
             },
-            "lastCheckedAt": "2026-12-22T20:43:56Z",
+            "lastCheckedAt": "2026-12-23T20:29:05Z",
             "lastError": null,
             "history": [
                 {
@@ -88,7 +88,7 @@
                 "changelogHash": "sha256:33cdfcf46daba3e7ecf68b4c94d8f859703446f82e868965a2dbb21ebe128718",
                 "fetchedAt": "2026-12-15T11:53:35Z"
             },
-            "lastCheckedAt": "2026-12-22T20:43:56Z",
+            "lastCheckedAt": "2026-12-23T20:29:06Z",
             "lastError": null,
             "history": [
                 {
@@ -194,7 +194,7 @@
                 "changelogHash": "sha256:3cf927193dcb59ce366869e5ac398cfda1ad1c3e3eac2c46f2315b88103f1c61",
                 "fetchedAt": "2026-12-18T19:35:00Z"
             },
-            "lastCheckedAt": "2026-12-22T20:44:11Z",
+            "lastCheckedAt": "2026-12-23T20:29:21Z",
             "lastError": null,
             "history": [
                 {
@@ -264,13 +264,13 @@
             "url": "https://apps.apple.com/jp/app/yyprobe-%E4%BC%9A%E8%A9%B1%E3%81%AE%E5%8F%AF%E8%A6%96%E5%8C%96%E3%82%A2%E3%83%97%E3%83%AA/id1493896577?uo=4",
             "developer": "EQUOS RESEARCH CO.,LTD.",
             "latest": {
-                "version": "9.7.7",
-                "updated": 1797448203,
-                "recentChanges": "本バージョンでは下記対応を行いました。\n・内部的品質改善",
-                "changelogHash": "sha256:8156cade764de86fbd0f388993fad016cd73d23a6a246745eb8b4c6fbfd7e61e",
-                "fetchedAt": "2026-12-16T22:31:17Z"
+                "version": "9.7.9",
+                "updated": 1797967987,
+                "recentChanges": "本バージョンでは下記対応を行いました。\n本バージョンでは下記対応を行いました。\n\n・ふりがな付き字幕の表示と、AiLENSでの字幕表示を改善しました。\n・確定済みの発言が更新されたときに、次の発言の吹き出しが一瞬消える問題を修正しました。\n・高精度認識モードで、発言の途中に不要な改行が入る問題を修正しました。\n・内部的な品質を改善しました。",
+                "changelogHash": "sha256:cecc38a4a820492263c7b1bda291597ce0fbbfe66ebbae14ab432842bc258d04",
+                "fetchedAt": "2026-12-23T20:29:07Z"
             },
-            "lastCheckedAt": "2026-12-22T20:43:58Z",
+            "lastCheckedAt": "2026-12-23T20:29:07Z",
             "lastError": null,
             "history": [
                 {
@@ -492,6 +492,16 @@
                     "fetchedAt": "2026-12-16T22:31:17Z",
                     "gapSuspected": false,
                     "versionCompare": "parsed"
+                },
+                {
+                    "version": "9.7.9",
+                    "previousVersion": "9.7.7",
+                    "updated": 1797967987,
+                    "recentChanges": "本バージョンでは下記対応を行いました。\n本バージョンでは下記対応を行いました。\n\n・ふりがな付き字幕の表示と、AiLENSでの字幕表示を改善しました。\n・確定済みの発言が更新されたときに、次の発言の吹き出しが一瞬消える問題を修正しました。\n・高精度認識モードで、発言の途中に不要な改行が入る問題を修正しました。\n・内部的な品質を改善しました。",
+                    "changelogHash": "sha256:cecc38a4a820492263c7b1bda291597ce0fbbfe66ebbae14ab432842bc258d04",
+                    "fetchedAt": "2026-12-23T20:29:07Z",
+                    "gapSuspected": true,
+                    "versionCompare": "parsed"
                 }
             ]
         },
@@ -506,7 +516,7 @@
                 "changelogHash": "sha256:61055fd921a70bf5b6260786e89eb48f78983472807b818d8ca4acdd55e712bc",
                 "fetchedAt": "2026-12-20T19:08:54Z"
             },
-            "lastCheckedAt": "2026-12-22T20:43:59Z",
+            "lastCheckedAt": "2026-12-23T20:29:09Z",
             "lastError": null,
             "history": [
                 {
@@ -792,7 +802,7 @@
                 "changelogHash": "sha256:4dd3400c7b7e0db16ee7af8b4ce0441c58d4e92bad0ab51b693a8687a26edf76",
                 "fetchedAt": "2026-12-19T19:01:38Z"
             },
-            "lastCheckedAt": "2026-12-22T20:44:00Z",
+            "lastCheckedAt": "2026-12-23T20:29:10Z",
             "lastError": null,
             "history": [
                 {
@@ -968,7 +978,7 @@
                 "changelogHash": "sha256:60b6a4efc6ade2ee4cbc03898222a8cafce6da4e3156f59e7f82e387c21f86c7",
                 "fetchedAt": "2026-11-27T23:17:29Z"
             },
-            "lastCheckedAt": "2026-12-22T20:44:02Z",
+            "lastCheckedAt": "2026-12-23T20:29:11Z",
             "lastError": null,
             "history": [
                 {
@@ -1004,7 +1014,7 @@
                 "changelogHash": "sha256:60b6a4efc6ade2ee4cbc03898222a8cafce6da4e3156f59e7f82e387c21f86c7",
                 "fetchedAt": "2026-11-26T23:34:14Z"
             },
-            "lastCheckedAt": "2026-12-22T20:44:03Z",
+            "lastCheckedAt": "2026-12-23T20:29:13Z",
             "lastError": null,
             "history": [
                 {
@@ -1040,7 +1050,7 @@
                 "changelogHash": "sha256:f4890d5bf1f13aa11b31dcd0d8739837c944344d7598be6720517a17d711ae22",
                 "fetchedAt": "2026-12-03T17:05:30Z"
             },
-            "lastCheckedAt": "2026-12-22T20:44:04Z",
+            "lastCheckedAt": "2026-12-23T20:29:15Z",
             "lastError": null,
             "history": [
                 {
@@ -1086,7 +1096,7 @@
                 "changelogHash": "sha256:60b6a4efc6ade2ee4cbc03898222a8cafce6da4e3156f59e7f82e387c21f86c7",
                 "fetchedAt": "2026-11-27T23:17:32Z"
             },
-            "lastCheckedAt": "2026-12-22T20:44:06Z",
+            "lastCheckedAt": "2026-12-23T20:29:16Z",
             "lastError": null,
             "history": [
                 {
@@ -1122,7 +1132,7 @@
                 "changelogHash": "sha256:a868f25453378bec664a8d2d3e51b412e11edde07bf88b645bdb0ae32a456a38",
                 "fetchedAt": "2026-12-22T01:34:07Z"
             },
-            "lastCheckedAt": "2026-12-22T20:44:07Z",
+            "lastCheckedAt": "2026-12-23T20:29:18Z",
             "lastError": null,
             "history": [
                 {
@@ -1148,7 +1158,7 @@
                 "changelogHash": "sha256:52d05c1becb6043d5ba6b288d7b31e2912e22cd88a7e0d13e30d8e7a3f012c67",
                 "fetchedAt": "2026-12-22T01:34:07Z"
             },
-            "lastCheckedAt": "2026-12-22T20:44:09Z",
+            "lastCheckedAt": "2026-12-23T20:29:19Z",
             "lastError": null,
             "history": [
                 {
